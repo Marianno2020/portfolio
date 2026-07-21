@@ -17,6 +17,10 @@
         integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
 
+    <!-- Presentation des ProjetS -->
+    <link rel="stylesheet" href="css/portfolio-projets.css">
+    <script src="js/portfolio-projets.js" defer></script>
+
     <title>Mr Marianno</title>
 </head>
 
@@ -195,10 +199,9 @@
                     </div>
 
                 </div>
-
+                <!-- Skill Container -->
                 <h2 class="title"> My <span> Skills</span></h2>
                 <hr class="line">
-                <!-- Skill Container -->
                 <div class="resume_container">
                     <div class="left_resume">
                         <h2 class="resume_title"><i class="fas fa-code"></i> Coding</h2>
@@ -265,6 +268,37 @@
 
                     </div>
                 </div>
+
+                <!-- Projet Container -->
+                <h2 class="title"> My <span> Projets</span></h2>
+                <hr class="line">
+                <p class="subtitle">Aperçus et démonstrations de mes applications mobiles et plateformes web — captures et vidéos en direct.</p>
+
+
+                <section class="projects-section">
+                    <div class="proj-filters">
+                        <button class="proj-filter active" data-filter="all">Tout</button>
+                        <button class="proj-filter" data-filter="mobile"><i class="fas fa-mobile-screen-button"></i> Mobile</button>
+                        <button class="proj-filter" data-filter="web"><i class="fas fa-globe"></i> Web</button>
+                        <button class="proj-filter" data-filter="video"><i class="fas fa-video"></i> Vidéos</button>
+                    </div>
+
+                    <div class="proj-grid" id="projGrid"></div>
+                </section>
+
+                <div class="resume_container">
+                    <div class="lightbox" id="lightbox">
+                        <button class="lightbox-close" id="lightboxClose"><i class="fas fa-xmark"></i></button>
+                        <div class="lightbox-inner">
+                            <div class="lightbox-media" id="lightboxMedia"></div>
+                            <div class="lightbox-info">
+                            <h3 class="proj-name" id="lightboxTitle"></h3>
+                            <p class="proj-desc" id="lightboxDesc"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div> 
+
             </div>
         </div>
     </div>
