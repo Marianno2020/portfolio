@@ -97,26 +97,26 @@
                 <h2 class="title">Contact <span>Me &#129313;</span></h2>
                 <hr class="line">
                 <div class="contact_container">
-                    <form action="post">
+                    <form action="https://formspree.io/f/xgogqkkl" method="POST">
                         <div class="form_name_row">
                             <div class="left_form_row">
-                                <label>First Name</label>
-                                <input type="text" required placeholder="Enter First Name">
+                                <label for="email">Email</label>
+                                <input type="email" name="email" id="email" required placeholder="Enter Email">
+
+                                <label for="message">Message</label>
+                                <textarea name="message" id="message" cols="30" rows="10" required placeholder="Enter Message"></textarea>
+
+                                <input type="submit" value="Send" id="send_button">
                             </div>
+
                             <div class="right_form_row">
-                                <label>Last Name</label>
-                                <input type="text" required placeholder="Enter Last Name">
+                                <label>Mon dernier CV</label>
+                                <a href="assets/cv/CV_Pierre_Marianno_MANJARIVELO.pdf"
+                                 download="CV_Pierre_Marianno.pdf" id="cv_download_btn" class="download_btn">
+                                    📄 Télécharger mon CV
+                                </a>
                             </div>
                         </div>
-                        <label>Email</label>
-                        <input type="email" name="" id="" required placeholder="Enter Email">
-                        <label>Phone Number</label>
-                        <input type="text" name="" id="" required placeholder="Enter Phone Number">
-                        <label>Subject</label>
-                        <input type="text" name="" id="" required placeholder="Enter Subject">
-                        <label>Message</label>
-                        <textarea name="" id="" cols="30" rows="10" required placeholder="Enter Message"></textarea>
-                        <input type="submit" value="Send" id="send_button">
                     </form>
                 </div>
             </div>

@@ -681,3 +681,17 @@ li .profile_title {
     }
 }
 
+.download_btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #333;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.download_btn:hover {
+    background-color: #555;
+}
+
