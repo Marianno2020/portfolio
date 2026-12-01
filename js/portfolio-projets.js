@@ -8,8 +8,8 @@ const projects = [
     cat: "mobile",
     frame: "phone",
     type: "image",
-    src: "https://picsum.photos/seed/mobile1/400/800",
-    title: "App Mobile — Gestion de tâches",
+    src: "img/tahiry/1.jpg",
+    title: "App Mobile — Vente",
     desc: "Application Flutter avec synchronisation temps réel.",
     tags: ["Flutter", "Firebase"]
   },
@@ -44,8 +44,8 @@ const projects = [
     cat: "video",
     frame: "video-thumb",
     type: "video",
-    thumb: "https://picsum.photos/seed/apkdemo/700/440",
-    src: "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+    thumb: "img/tahiry/tahiryIcone.png",
+    src: "video/tahiry/PresentationTahiry.mp4",
     title: "Démo MyAPK",
     desc: "Démonstration de l'application mobile en conditions réelles.",
     tags: ["Flutter", "APK"]
